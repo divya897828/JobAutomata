@@ -268,20 +268,6 @@ export function AboutPage({ onNavigate, onOpenDashboard }: AboutPageProps) {
             Every application is truthful, accurate, and submitted with your explicit consent. We believe in ethical job searching that benefits both candidates and employers.
           </p>
           
-          {/* Cancel Anytime Notice */}
-          <div className="bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl p-6 max-w-2xl mx-auto">
-            <p className="text-xl mb-4">
-              <span className="font-semibold text-sky-300">Flexibility First:</span> Cancel anytime, no questions asked
-            </p>
-            {onOpenDashboard && (
-              <Button
-                onClick={onOpenDashboard}
-                className="bg-gradient-to-r from-sky-500 to-blue-600 hover:from-sky-600 hover:to-blue-700 text-white rounded-full px-8 py-6 text-lg font-semibold shadow-lg"
-              >
-                Browse Sponsored Visa Jobs Dashboard
-              </Button>
-            )}
-          </div>
         </div>
       </section>
 

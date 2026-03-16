@@ -395,4 +395,4 @@ Both use Formspree but serve different purposes!
 
 ---
 
-*Last Updated: February 7, 2026 - Contact form configured with Formspree*
+*Last Updated: March 16, 2026 - Contact form configured with Formspree*

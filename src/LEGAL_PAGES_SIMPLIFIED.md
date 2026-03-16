@@ -495,4 +495,4 @@ People will actually read these now!
 
 ---
 
-*Last Updated: February 7, 2026 - Legal pages dramatically simplified*
+*Last Updated:  March 16, 2026 - Legal pages dramatically simplified*

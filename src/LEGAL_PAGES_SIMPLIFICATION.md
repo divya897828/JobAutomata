@@ -341,4 +341,4 @@ The pages maintain all necessary legal protections while being more approachable
 
 ---
 
-*Last Updated: February 7, 2026 - Legal pages simplified and service-focused*
+*Last Updated:  March 16, 2026 - Legal pages simplified and service-focused*

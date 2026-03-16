@@ -26,7 +26,7 @@ export function PrivacyPolicyPage({ onNavigate }: PrivacyPolicyPageProps) {
             <h1 className="text-4xl font-bold">Privacy Policy</h1>
           </div>
           <p className="text-sky-200 text-lg">
-            Last Updated: February 7, 2026
+            Last Updated:  March 16, 2026
           </p>
         </div>
       </div>

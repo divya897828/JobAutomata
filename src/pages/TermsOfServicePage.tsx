@@ -26,7 +26,7 @@ export function TermsOfServicePage({ onNavigate }: TermsOfServicePageProps) {
             <h1 className="text-4xl font-bold">Terms of Service</h1>
           </div>
           <p className="text-sky-200 text-lg">
-            Last Updated: February 7, 2026
+            Last Updated:  March 16, 2026
           </p>
         </div>
       </div>

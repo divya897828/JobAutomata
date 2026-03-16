@@ -1,4 +1,4 @@
-import { Mail, Linkedin, Twitter, Shield, CheckCircle, Lock } from "lucide-react";
+import { Mail, Linkedin, Twitter, Shield, CheckCircle, Lock, Instagram } from "lucide-react";
 
 interface UpdatedFooterProps {
   onNavigate: (page: "home" | "how-it-works" | "pricing" | "about" | "contact" | "terms" | "privacy") => void;
@@ -38,9 +38,9 @@ export function UpdatedFooter({ onNavigate }: UpdatedFooterProps) {
             <div className="text-2xl text-white mb-4">JobAutometa</div>
             <p className="text-sm text-gray-400 mb-4">We apply to jobs for you: intelligently, ethically, and personally.</p>
             <div className="flex gap-4">
-              <a href="#" className="hover:text-sky-400 transition-colors"><Linkedin className="w-5 h-5" /></a>
-              <a href="#" className="hover:text-sky-400 transition-colors"><Twitter className="w-5 h-5" /></a>
-              <a href="#" className="hover:text-sky-400 transition-colors"><Mail className="w-5 h-5" /></a>
+              <a href="https://www.linkedin.com/company/jobautometa/" className="hover:text-sky-400 transition-colors"><Linkedin className="w-5 h-5" /></a>
+              <a href="https://www.instagram.com/jobautometa?igsh=NTc4MTIwNjQ2YQ==" className="hover:text-sky-400 transition-colors"><Instagram className="w-5 h-5" /></a>
+              <a href="mailto:support@jobautometa.com" className="hover:text-sky-400 transition-colors"><Mail className="w-5 h-5" /></a>
             </div>
           </div>
 
@@ -92,7 +92,7 @@ export function UpdatedFooter({ onNavigate }: UpdatedFooterProps) {
 
         {/* Copyright */}
         <div className="border-t border-slate-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-gray-400">
-          <p>© 2025 JobAutometa. All rights reserved.</p>
+          <p>© 2025-2026 JobAutometa. All rights reserved.</p>
           <p>Built with AI + Human Expertise 🚀</p>
         </div>
       </div>

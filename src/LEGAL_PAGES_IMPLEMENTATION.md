@@ -260,7 +260,7 @@ Before going live, update these placeholder emails in both documents:
 │ [← Back to Home]                      │
 │                                       │
 │ 📄 Terms of Service                   │
-│    Last Updated: February 7, 2026     │
+│    Last Updated:  March 16, 2026     │
 └───────────────────────────────────────┘
 
 ┌───────────────────────────────────────┐
@@ -284,7 +284,7 @@ Before going live, update these placeholder emails in both documents:
 │ [← Back to Home]                      │
 │                                       │
 │ 🛡️ Privacy Policy                     │
-│    Last Updated: February 7, 2026     │
+│    Last Updated:  March 16, 2026     │
 └───────────────────────────────────────┘
 
 ┌───────────────────────────────────────┐
