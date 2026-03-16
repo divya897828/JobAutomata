@@ -54,12 +54,19 @@ export function CompanyLogos() {
             {[...companies, ...companies, ...companies].map((company, i) => (
               <div key={i} className="flex-shrink-0 flex items-center gap-4">
                 <img 
-                  src={company.customLogo || `https://logo.clearbit.com/${company.domain}`}
+                  src={company.customLogo || `https://img.logo.dev/${company.domain}?token=pk_anonymous&size=64`}
                   alt={`${company.name} logo`}
                   className="h-12 w-12 object-contain flex-shrink-0"
+                  loading="lazy"
                   onError={(e) => {
-                    // Fallback if logo fails to load
-                    e.currentTarget.style.display = 'none';
+                    // Fallback to Google's favicon service
+                    const target = e.currentTarget;
+                    if (!target.dataset.fallback) {
+                      target.dataset.fallback = "1";
+                      target.src = `https://www.google.com/s2/favicons?domain=${company.domain}&sz=128`;
+                    } else {
+                      target.style.display = 'none';
+                    }
                   }}
                 />
                 <span 
