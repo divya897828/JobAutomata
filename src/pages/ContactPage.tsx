@@ -29,7 +29,7 @@ export function ContactPage() {
 
     try {
       // Formspree endpoint - REPLACE WITH YOUR ACTUAL FORMSPREE ENDPOINT
-      const response = await fetch("https://formspree.io/f/YOUR_FORMSPREE_ENDPOINT_ID", {
+      const response = await fetch("https://formspree.io/f/xaqdypzy", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",

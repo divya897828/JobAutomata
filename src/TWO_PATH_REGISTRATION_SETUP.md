@@ -362,7 +362,7 @@ const handleGoogleSignIn = async () => {
 
 ### Full Service Registration  
 **Current**: Uses Formspree (already implemented)
-**Endpoint**: `https://formspree.io/f/YOUR_ENDPOINT`
+**Endpoint**: `https://formspree.io/f/xaqdypzy`
 **Data sent**:
 ```json
 {

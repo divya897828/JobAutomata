@@ -22,7 +22,7 @@ export function RegistrationModal({ isOpen, onClose }: RegistrationModalProps) {
     e.preventDefault();
     setIsSubmitting(true);
     try {
-      const response = await fetch("https://formspree.io/f/YOUR_FORM_ID", {
+      const response = await fetch("https://formspree.io/f/xaqdypzy", {
         method: "POST",
         body: new FormData(e.currentTarget),
         headers: { Accept: "application/json" },
@@ -84,20 +84,29 @@ export function RegistrationModal({ isOpen, onClose }: RegistrationModalProps) {
               <Input id="phone" name="phone" type="tel" required pattern="^[0-9]{10}$" value={formData.phone} onChange={(e) => setFormData({ ...formData, phone: e.target.value })} placeholder="5551234567" />
             </div>
 
-            <div className="space-y-2">
-              <Label htmlFor="service">What services are you looking for? <span className="text-red-500">*</span></Label>
-              <Select name="service" required value={formData.service} onValueChange={(v) => setFormData({ ...formData, service: v })}>
-                <SelectTrigger><SelectValue placeholder="Select a service" /></SelectTrigger>
-                <SelectContent>
-                  <SelectItem value="resume-optimization">Resume Optimization</SelectItem>
-                  <SelectItem value="full-time-application-support">Full Time Application Support</SelectItem>
-                  <SelectItem value="career-guidance">Career Guidance</SelectItem>
-                  <SelectItem value="interview-prep">Interview Prep</SelectItem>
-                  <SelectItem value="linkedin-guidance">LinkedIn Guidance</SelectItem>
-                  <SelectItem value="networking-guidance">Networking Guidance</SelectItem>
-                </SelectContent>
-              </Select>
-            </div>
+          <div className="space-y-2">
+  <Label htmlFor="service">What services are you looking for? <span className="text-red-500">*</span></Label>
+  
+  {/* ADD THIS HIDDEN INPUT HERE */}
+  <input type="hidden" name="service" value={formData.service} />
+  
+  <Select 
+    required 
+    value={formData.service} 
+    onValueChange={(v) => setFormData({ ...formData, service: v })}
+  >
+    <SelectTrigger><SelectValue placeholder="Select a service" /></SelectTrigger>
+    <SelectContent>
+      <SelectItem value="resume-optimization">Resume Optimization</SelectItem>
+      <SelectItem value="full-time-application-support">Full Time Application Support</SelectItem>
+      <SelectItem value="career-guidance">Career Guidance</SelectItem>
+      <SelectItem value="interview-prep">Interview Prep</SelectItem>
+      <SelectItem value="linkedin-guidance">LinkedIn Guidance</SelectItem>
+      <SelectItem value="networking-guidance">Networking Guidance</SelectItem>
+    </SelectContent>
+  </Select>
+</div>
+
 
             <div className="space-y-2">
               <Label htmlFor="extraInfo">Any extra info? <span className="text-slate-500">(Optional)</span></Label>
